@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi, I'm Andrew 👋
+AI Enablement | Business Solutions | Rapid Prototyping
 
-<!--
-**Agile-Andy/Agile-Andy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technology professional with over 15 years of experience turning business requirements into practical technology solutions. I specialise in AI-assisted development, workflow automation and systems integration.
+Selected projects
+- TandyFlix — Bespoke Samsung Tizen media application.
+- Job Navigator — Career management application.
+- Scrum Ltd Accounts — Business accounting and administration tooling.
+- Hello Formby — Independent community news platform.
+Technologies
+Claude Code
+GitHub Copilot
+Jira
+Confluence
+REST APIs
+Markdown
+Git
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Background
+First-class BSc (Hons) Computer Networking, BCS-certified Business Analyst and experienced enterprise technology delivery professional.
